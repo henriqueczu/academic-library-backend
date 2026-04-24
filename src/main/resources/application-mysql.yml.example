@@ -1,0 +1,14 @@
+# Exemplo para quando voce adicionar Spring Data JPA e MySQL ao pom.xml.
+# Ative com: --spring.profiles.active=mysql
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/biblioteca_faculdade?useSSL=false&serverTimezone=America/Sao_Paulo&allowPublicKeyRetrieval=true
+    username: root
+    password: sua_senha
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true

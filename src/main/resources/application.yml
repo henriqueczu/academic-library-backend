@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: biblioteca
+
+server:
+  port: 8080
+
+app:
+  cors:
+    allowed-origins: http://localhost:4200
